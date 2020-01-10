@@ -1,0 +1,18 @@
+# Welcome to the javatripdf wiki!
+
+A partir du répertoire de bases
+Parcourir les répertoire et sous-repertoire
+pour chaque PDF , lire le pdf , analyse et move
+A la fin purger les répertoire vide
+
+## lire PDF
+
+## analyse mots clef
+mots ou phrase (regex) si trouver => mots clef + typeMotsClef (Rep1 , Rep2 , Rep3 , Fic1 , Fic2 )
+
+## move et rename fichier dans les sous répertoire
+déplace et rename du pdf analyser dans le repertoire/nom.pdf suivant les `typeMotsClef`
+
+`MotsClefRep1`_`MotsClefRep2`_`MotsClefRep3`/`MotsClefFic1`_`MotsClefFic2`.pdf  
+
+
