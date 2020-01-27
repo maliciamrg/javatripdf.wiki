@@ -15,6 +15,7 @@ Le paramétre -d est obligatoire et le paramétre -f ou-d est obligatoire
 
 
 ## lire PDF
+[Lire un pdf en Java ](https://mkyong.com/java/pdfbox-how-to-read-pdf-file-in-java/)
 
 ## analyse mots clef
 mots ou phrase (regex) si trouver => mots clef + typeMotsClef (Rep1 , Rep2 , Rep3 , Fic1 , Fic2 )
