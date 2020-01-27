@@ -5,6 +5,15 @@ Parcourir les répertoire et sous-repertoire
 pour chaque PDF , lire le pdf , analyse et move
 A la fin purger les répertoire vide
 
+## paramètre 
+-f : fichier pdf à traiter 
+-r : répertoire a traiter (scan répertoire et sous repertoire pour trouver des pdf) 
+-d : répertoire racine de destination 
+
+-d est obligatoire 
+-f ou-d est obligatoire 
+
+
 ## lire PDF
 
 ## analyse mots clef
