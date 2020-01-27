@@ -12,8 +12,8 @@ A la fin purger les répertoire vide
 
 -d : répertoire racine de destination 
 
--d est obligatoire 
 
+-d est obligatoire 
 -f ou-d est obligatoire 
 
 
